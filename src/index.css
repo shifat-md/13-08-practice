@@ -21,3 +21,10 @@
 .slick-dots .slick-active div{
   @apply bg-primary border-2 border-white
 }
+
+.categoryItem:hover .icon svg g path {
+  stroke: #fff;
+}
+.categoryItem:hover .icon svg g line {
+  stroke: #fff;
+}

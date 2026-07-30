@@ -11,6 +11,7 @@ import Chair from '../assets/chair.png'
 import Slider from "react-slick";
 import { FaArrowRight } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
+import Button from './Button';
 
 
 
@@ -57,7 +58,7 @@ const FlashSales = () => {
 
 
 
-  const conduct_date = '2026-08-12 12:12:12';
+  const conduct_date = '2026-08-30 12:12:12';
   const [count, setCount] = useState({})
 
   useEffect(() => {
@@ -87,85 +88,87 @@ const FlashSales = () => {
             <div>
               <Card
                 imgSrc={GamePad}
-                percent="-40"
+                percent="-40%"
                 title="HAVIT HV-G92 Gamepad"
                 price="160"
                 disPrice="140"
-                review="88"
+                review="(88)"
               />
             </div>
             <div>
               <Card
                 imgSrc={KeyBoard}
-                percent="-35"
-                title="HAVIT HV-G92 Gamepad"
+                percent="-35%"
+                title="AK-900 Wired Keyboard"
                 price="1160"
                 disPrice="960"
-                review="75"
+                review="(75)"
               />
             </div>
             <div>
               <Card
                 imgSrc={Monitor}
-                percent="-30"
-                title="HAVIT HV-G92 Gamepad"
+                percent="-30%"
+                title="IPS LCD Gaming Monitor"
                 price="400"
                 disPrice="370"
-                review="99"
+                review="(79)"
               />
             </div>
             <div>
               <Card
                 imgSrc={Chair}
-                percent="-25"
-                title="HAVIT HV-G92 Gamepad"
+                percent="-25%"
+                title="S-Series Comfort Chair "
                 price="400"
                 disPrice="375"
-                review="99"
+                review="(77)"
               />
             </div>
             <div>
               <Card
                 imgSrc={GamePad}
-                percent="-40"
+                percent="-40%"
                 title="HAVIT HV-G92 Gamepad"
                 price="160"
                 disPrice="140"
-                review="88"
+                review="(90)"
               />
             </div>
             <div>
               <Card
                 imgSrc={KeyBoard}
-                percent="-35"
-                title="HAVIT HV-G92 Gamepad"
-                price="160"
-                disPrice="140"
-                review="88"
+                percent="-35%"
+                title="AK-900 Wired Keyboard"
+                price="1160"
+                disPrice="960"
+                review="(75)"
               />
             </div>
             <div>
               <Card
                 imgSrc={Monitor}
                 percent="-30"
-                title="HAVIT HV-G92 Gamepad"
-                price="160"
-                disPrice="140"
-                review="88"
+                title="IPS LCD Gaming Monitor"
+                price="400"
+                disPrice="370"
+                review="(99)"
               />
             </div>
             <div>
               <Card
                 imgSrc={Chair}
                 percent="-25"
-                title="HAVIT HV-G92 Gamepad"
-                price="160"
-                disPrice="140"
-                review="88"
+                title="S-Series Comfort Chair "
+                price="400"
+                disPrice="375"
+                review="(99)"
               />
             </div>
           </Slider.default>
         </div>
+        <Button className='mx-auto block mt-10'>View All Products</Button>
+        <div className=' border-b border-secondary mt-15 mb-20'></div>
       </Container>
     </div>
   )
