@@ -3,12 +3,12 @@ import { Rate } from 'antd'
 import { CiHeart } from "react-icons/ci";
 import { MdOutlineRemoveRedEye } from "react-icons/md";
 
-const Card = ({ imgSrc, percent, title, price, disPrice, review, num }) => {
+const Card = ({ imgSrc, percent, title, price, disPrice, review,rating}) => {
     return (
         <>
             <div className='w-67.5 group'>
                 <div className='relative bg-[#F5F5F5] overflow-hidden'>
-                    <span className='absolute left-3 top-3 px-3 py-2 bg-primary rounded-sm text-xs text-white'>{percent}</span>
+                    <span className='absolute left-3 top-3 px-3 py-2 bg-primary rounded-sm text-xs text-white'>{percent}%</span>
                     <img src={imgSrc} className='px-10 py-8.75' alt="" />
                     <div className='absolute top-3 right-3 space-y-2'>
                         <div className=' size-8.5 flex items-center justify-center bg-white rounded-full'>
@@ -26,8 +26,8 @@ const Card = ({ imgSrc, percent, title, price, disPrice, review, num }) => {
                     <h4 className='text-[#0000006b] line-through font-medium'>${price}</h4>
                 </div>
                 <div className='flex gap-4'>
-                    <Rate allowHalf defaultValue />
-                    <h4>{review}</h4>
+                    <Rate allowHalf value={rating} />
+                    <h4 className='text-secondary'>({review})</h4>
                 </div>
             </div>
         </>

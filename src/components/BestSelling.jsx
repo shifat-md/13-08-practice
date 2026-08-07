@@ -42,7 +42,7 @@ const BestSelling = () => {
                         title="The north coat"
                         price="360"
                         disPrice="260"
-                        review="(66)"
+                        review="66"
                     />
                     <Card
                         imgSrc={bag}
@@ -50,7 +50,7 @@ const BestSelling = () => {
                         title="Gucci duffle bag"
                         price="1160"
                         disPrice="960"
-                        review="(66)"
+                        review="66"
                     />
                     <Card
                         imgSrc={cooler}
@@ -58,14 +58,14 @@ const BestSelling = () => {
                         title="RGB liquid CPU Cooler"
                         price="160"
                         disPrice="170"
-                        review="(55)"
+                        review="55"
                     />
                     <Card
                         imgSrc={shelf}
 
                         title="Small BookSelf"
                         disPrice="360"
-                        review="(66)"
+                        review="66"
 
                     />
                 </div>

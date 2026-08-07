@@ -92,7 +92,7 @@ const FlashSales = () => {
                 title="HAVIT HV-G92 Gamepad"
                 price="160"
                 disPrice="140"
-                review="(88)"
+                review="88"
               />
             </div>
             <div>
@@ -102,7 +102,7 @@ const FlashSales = () => {
                 title="AK-900 Wired Keyboard"
                 price="1160"
                 disPrice="960"
-                review="(75)"
+                review="75"
               />
             </div>
             <div>
@@ -112,7 +112,7 @@ const FlashSales = () => {
                 title="IPS LCD Gaming Monitor"
                 price="400"
                 disPrice="370"
-                review="(79)"
+                review="79"
               />
             </div>
             <div>
@@ -122,7 +122,7 @@ const FlashSales = () => {
                 title="S-Series Comfort Chair "
                 price="400"
                 disPrice="375"
-                review="(77)"
+                review="77"
               />
             </div>
             <div>
@@ -132,7 +132,7 @@ const FlashSales = () => {
                 title="HAVIT HV-G92 Gamepad"
                 price="160"
                 disPrice="140"
-                review="(90)"
+                review="90"
               />
             </div>
             <div>
@@ -142,7 +142,7 @@ const FlashSales = () => {
                 title="AK-900 Wired Keyboard"
                 price="1160"
                 disPrice="960"
-                review="(75)"
+                review="75"
               />
             </div>
             <div>
@@ -152,7 +152,7 @@ const FlashSales = () => {
                 title="IPS LCD Gaming Monitor"
                 price="400"
                 disPrice="370"
-                review="(99)"
+                review="99"
               />
             </div>
             <div>
@@ -162,7 +162,7 @@ const FlashSales = () => {
                 title="S-Series Comfort Chair "
                 price="400"
                 disPrice="375"
-                review="(99)"
+                review="99"
               />
             </div>
           </Slider.default>

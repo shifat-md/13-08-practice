@@ -1,5 +1,7 @@
 import React from 'react'
 import Container from './Container'
+import { NavLink } from "react-router";
+
 
 const Header = () => {
   return (
@@ -8,7 +10,7 @@ const Header = () => {
         <Container>
           <div className='flex justify-between'>
             <div></div>
-            <p className='text-sm flex gap-2'>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%! <span className='border-b'>ShopNow</span></p>
+            <p className='text-sm flex gap-2'>Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!<NavLink to="/shop"><span className='border-b'>ShopNow</span></NavLink></p>
             <select name="" id="" className='bg-black text-sm'>
               <option value="">English</option>
               <option value="">Bangla</option>

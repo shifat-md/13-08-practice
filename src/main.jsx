@@ -5,11 +5,15 @@ import { RouterProvider } from "react-router/dom";
 import { Router } from './Router';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import { Provider } from 'react-redux'
+import { store } from './Store';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={Router} />,
-  </StrictMode>,
+    <Provider store={store}>
+    <RouterProvider router={Router} />
+    </Provider>
+  </StrictMode>
 )

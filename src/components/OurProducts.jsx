@@ -64,7 +64,7 @@ const OurProducts = () => {
                                         title="Breed Dry Dog Food"
                                         
                                         disPrice="100"
-                                        review="(35)"
+                                        review="35"
                         />
                         <Card
                         imgSrc={DogFood}
@@ -72,7 +72,7 @@ const OurProducts = () => {
                                         title="Breed Dry Dog Food"
 
                                         disPrice="100"
-                                        review="(35)"
+                                        review="35"
                         />
                         
                     </div>
@@ -83,7 +83,7 @@ const OurProducts = () => {
                                         title="CANON EOS DSLR Camera"
                                       
                                         disPrice="360"
-                                        review="(95)"
+                                        review="95"
                         />
                         <Card
                         imgSrc={Dslr}
@@ -91,7 +91,7 @@ const OurProducts = () => {
                                         title="CANON EOS DSLR Camera"
                                        
                                         disPrice="360"
-                                        review="(95)"
+                                        review="95"
                         />
                     </div>
                     <div>
@@ -101,7 +101,7 @@ const OurProducts = () => {
                                         title="ASUS FHD Gaming Laptop"
                                    
                                         disPrice="700"
-                                        review="(325)"
+                                        review="325"
                         />
                         <Card
                         imgSrc={Laptop}
@@ -109,7 +109,7 @@ const OurProducts = () => {
                                         title="ASUS FHD Gaming Laptop"
                                     
                                         disPrice="700"
-                                        review="(325)"
+                                        review="325"
                         />
                     </div>
                     <div>
@@ -119,7 +119,7 @@ const OurProducts = () => {
                                         title="Breed Dry Dog Food"
                                         
                                         disPrice="100"
-                                        review="(35)"
+                                        review="35"
                         />
                         <Card
                         imgSrc={DogFood}
@@ -127,7 +127,7 @@ const OurProducts = () => {
                                         title="Breed Dry Dog Food"
 
                                         disPrice="100"
-                                        review="(35)"
+                                        review="35"
                         />
                         
                     </div>
@@ -138,7 +138,7 @@ const OurProducts = () => {
                                         title="ASUS FHD Gaming Laptop"
                                    
                                         disPrice="700"
-                                        review="(325)"
+                                        review="325"
                         />
                         <Card
                         imgSrc={Laptop}
@@ -146,7 +146,7 @@ const OurProducts = () => {
                                         title="ASUS FHD Gaming Laptop"
                                     
                                         disPrice="700"
-                                        review="(325)"
+                                        review="325"
                         />
                     </div>
                 </Slider.default>
