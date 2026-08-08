@@ -2,11 +2,23 @@ import React from 'react'
 import { Rate } from 'antd'
 import { CiHeart } from "react-icons/ci";
 import { MdOutlineRemoveRedEye } from "react-icons/md";
+import { useNavigate } from 'react-router';
 
-const Card = ({ imgSrc, percent, title, price, disPrice, review,rating}) => {
+const Card = ({ id, imgSrc, percent, title, price, disPrice, review, rating }) => {
+
+    let navigate = useNavigate()
+
+    const handleProductDetails = () => {
+        if (id) {
+            navigate(`/productDetails/${id}`)
+        } else {
+            navigate('/productDetails')
+        }
+    }
+
     return (
         <>
-            <div className='w-67.5 group'>
+            <div onClick={handleProductDetails} className='w-67.5 group'>
                 <div className='relative bg-[#F5F5F5] overflow-hidden'>
                     <span className='absolute left-3 top-3 px-3 py-2 bg-primary rounded-sm text-xs text-white'>{percent}%</span>
                     <img src={imgSrc} className='px-10 py-8.75' alt="" />

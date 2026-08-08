@@ -18,6 +18,7 @@ const Paginate = ({ itemsPerPage, products: productsProp }) => {
                     currentItems.map((item) => (
                         <div key={item.id || item.title}>
                             <Card
+                                id={item.id}
                                 imgSrc={item.thumbnail}
                                 percent={item.discountPercentage}
                                 title={item.title}
@@ -61,18 +62,18 @@ const Paginate = ({ itemsPerPage, products: productsProp }) => {
             <Items currentItems={currentItems} />
             <PaginateComponent
                 breakLabel="..."
-                nextLabel="next >"
+                nextLabel=""
                 onPageChange={handlePageClick}
                 pageRangeDisplayed={5}
                 pageCount={pageCount}
-                previousLabel="< previous"
+                previousLabel=""
                 renderOnZeroPageCount={null}
                 containerClassName="flex gap-2 items-center"
                 pageClassName=""
-                pageLinkClassName="inline-block bg-black px-4 py-1 text-white text-sm rounded"
+                pageLinkClassName="inline-block bg-black px-4 py-1 text-white text-sm rounded cursor-pointer"
                 activeClassName="opacity-90"
                 breakClassName="px-2"
-                previousClassName="px-2"
+                previousClassName=""
                 nextClassName="px-2"
             />
         </>
